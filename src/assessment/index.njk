@@ -1,0 +1,23 @@
+---
+layout: "base.njk"
+view: "assessment"
+title: "Are you building or being consumed?"
+description: "Take a five-question AI habits assessment and find a starter project that fits your goals."
+---
+<noscript>
+<p class="wrap">Enable JavaScript for this activity or <a class="link" href="/lessons/">read a lesson</a>.</p>
+</noscript>
+<section class="tool">
+<div class="between">
+<span class="label red">Question 1 of 5</span>
+<a class="link" href="/">Exit</a>
+</div>
+<div class="track">
+<div style="width:20%">
+</div>
+</div>
+<h1 class="title" style="margin:42px 0">A homework problem has you stuck. What do you ask for?</h1>
+<button class="option" onclick="answers.push(0);render()">The finished answer</button>
+<button class="option" onclick="answers.push(1);render()">A hint after showing my attempt</button>
+<button class="option" onclick="answers.push(2);render()">A worked example to follow</button>
+</section>

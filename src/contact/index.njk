@@ -1,0 +1,9 @@
+---
+layout: "base.njk"
+view: "contact"
+title: "Contact Built Not Consumed"
+description: "Send feedback, ask about a resource or request an email preference change."
+---
+<article class="article">
+<h1 class="title">{{ title }}</h1>
+<p>Questions, corrections or a change to your email preferences? Leave a message without including sensitive information.</p>{% set formName="contact" %}{% set button="Send message" %}{% include "form.njk" %}</article>

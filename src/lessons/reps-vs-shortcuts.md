@@ -21,4 +21,4 @@ Adding weight looks different. It's asking AI to quiz you on a topic until you a
 
 Next time you reach for an AI tool, pause for five seconds and ask which one you're about to do. If it's a skipped rep, see if you can flip it into added weight instead. Same tool. Different outcome.
 
-More lessons like this are coming. If you haven't already, [get on the list](/#signup) so you don't miss them.
+More lessons like this are coming. If you haven't already, [get on the list](/challenge/#signup) so you don't miss them.

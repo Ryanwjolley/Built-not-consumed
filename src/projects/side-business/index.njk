@@ -1,0 +1,37 @@
+---
+layout: "base.njk"
+view: "business"
+title: "Plan a side business and price your first job"
+description: "Turn a skill into an offer. Estimate expenses, calculate hourly earnings and test your assumptions before quoting a customer."
+---
+<noscript>
+<p class="wrap">Enable JavaScript for this activity or <a class="link" href="/lessons/">read a lesson</a>.</p>
+</noscript>
+<article class="article">
+<span class="label red">Earn / 15 minutes</span>
+<h1 class="title">Plan a side business</h1>
+<p>Pick a service and a customer. Estimate one job, including setup, supplies and travel. Make a prediction about your hourly earnings first.</p>
+<div class="panel">
+<form id="create">
+<label>Service<input id="skill" required maxlength=100 placeholder="Wash two cars">
+</label>
+<label>Customer group<input id="customer" required maxlength=100 placeholder="Neighbors">
+</label>
+<label>Price per job ($)<input id="charge" required type=number min=0 max=1000000 step=0.01 placeholder="60">
+</label>
+<label>Expenses per job ($)<input id="cost" required type=number min=0 max=1000000 step=0.01 placeholder="12">
+</label>
+<label>Total hours<input id="hours" required type=number min=0 max=1000000 step=0.01 placeholder="4">
+</label>
+<button class="btn">Test my idea</button>
+</form>
+<div id="output" aria-live="polite">
+</div>
+</div>
+<h2>Do the hard part</h2>
+<p>Ask AI to list three expenses you may have overlooked. Verify the amounts yourself. Ask a potential customer what would make the service worth paying for before spending money.</p>
+<div class="actions">
+<a class="btn" href="/challenge/">Try the 7-Day Challenge</a>
+<a class="link" href="/projects/">All projects</a>
+</div>
+</article>
