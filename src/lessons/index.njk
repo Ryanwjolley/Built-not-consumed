@@ -1,31 +1,20 @@
 ---
-layout: base.njk
-title: "Lessons — Built Not Consumed"
-description: "Practical lessons on using AI to build, not to be consumed by it."
+layout: "base.njk"
+view: "lessons"
+title: "Practical AI lessons for young men"
+description: "Explore independent thinking, fact-checking and everyday AI projects you can try at home."
 ---
-
-<header class="page-hero">
-  <div class="wrap">
-    <span class="mono">The playbook</span>
-    <h1 class="display">Lessons</h1>
-  </div>
-</header>
-
-<section style="padding-top:0;">
-  <div class="wrap">
-    {% if collections.lessons.length > 0 %}
-    <div class="lesson-grid">
-      {% for lesson in collections.lessons %}
-      <a class="lesson-card" href="{{ lesson.url }}">
-        <span class="mono">{{ lesson.data.date | date }}</span>
-        <h3>{{ lesson.data.title }}</h3>
-        <p>{{ lesson.data.summary }}</p>
-        <span class="read">Read &rarr;</span>
-      </a>
-      {% endfor %}
-    </div>
-    {% else %}
-    <p class="empty-state">First lessons are coming soon. <a href="/#signup">Get on the list</a> to catch them the moment they're live.</p>
-    {% endif %}
-  </div>
-</section>
+<article class="article">
+<span class="label red">The library</span>
+<h1 class="title">Field notes.</h1>
+<p>Short lessons to put into practice today.</p>
+{% for post in collections.lessons %}<a class="row" href="{{ post.url }}">
+<span>
+<strong>{{ post.data.title | escape }}</strong>
+<small>{{ post.data.description or post.data.summary | escape }}</small>
+</span>
+</a>{% endfor %}
+<p>
+<a class="btn" href="/projects/">Choose a project</a>
+</p>
+</article>

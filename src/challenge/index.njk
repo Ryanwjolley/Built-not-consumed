@@ -1,0 +1,80 @@
+---
+layout: "base.njk"
+view: "challenge"
+title: "Free 7-day builder challenge"
+description: "Spend 15 minutes a day solving a real problem. Plan a project, build a prototype and test it with someone you know."
+---
+<article class="article">
+<span class="label red">Free / 15 minutes a day</span>
+<h1 class="title">7-Day Builder Challenge</h1>
+<p>Make something useful for someone you know. Start today and come back to check off each day.</p>
+<p id="progress" aria-live="polite">0 of 7 days complete</p>
+<div class="track">
+<div id="bar" style="width:0%">
+</div>
+</div>
+<p id="storage" class="muted">Progress stays in this browser.</p>
+<details open>
+<summary>Day 1 · Notice a problem</summary>
+<p>Write down three small frustrations from today. Pick one you can reproduce and describe who it affects.</p>
+<p>
+<label>
+<input type="checkbox" onchange="checkDay(0,this.checked)" > Completed day 1</label>
+</p>
+</details>
+<details >
+<summary>Day 2 · Sketch a solution</summary>
+<p>Draw the first screen on paper. Label the input, one action and the result. Cross out anything you can do without.</p>
+<p>
+<label>
+<input type="checkbox" onchange="checkDay(1,this.checked)" > Completed day 2</label>
+</p>
+</details>
+<details >
+<summary>Day 3 · Ask for criticism</summary>
+<p>Show your idea without private details to a friend or AI. Ask for three ways it could fail. Pick one change and explain your decision.</p>
+<p>
+<label>
+<input type="checkbox" onchange="checkDay(2,this.checked)" > Completed day 3</label>
+</p>
+</details>
+<details >
+<summary>Day 4 · Make a prototype</summary>
+<p>Build the smallest useful version with paper, a spreadsheet or the goal tracker. Test it with a real example.</p>
+<a class="link" href="/projects/build-an-app/">Open the goal tracker</a>
+<p>
+<label>
+<input type="checkbox" onchange="checkDay(3,this.checked)" > Completed day 4</label>
+</p>
+</details>
+<details >
+<summary>Day 5 · Break it</summary>
+<p>Try an empty input, a very large value and a duplicate. Write down what should happen and fix one weakness.</p>
+<p>
+<label>
+<input type="checkbox" onchange="checkDay(4,this.checked)" > Completed day 5</label>
+</p>
+</details>
+<details >
+<summary>Day 6 · Let someone try</summary>
+<p>Give a family member the prototype without explaining it. Watch where they pause. Change one thing to make the next step clearer.</p>
+<p>
+<label>
+<input type="checkbox" onchange="checkDay(5,this.checked)" > Completed day 6</label>
+</p>
+</details>
+<details >
+<summary>Day 7 · Teach it back</summary>
+<p>Show your finished project. Explain the original problem, what you built, how you checked it and what you would improve with another week.</p>
+<p>
+<label>
+<input type="checkbox" onchange="checkDay(6,this.checked)" > Completed day 7</label>
+</p>
+</details>
+<div class="actions">
+<a class="btn" href="/projects/">Explore projects</a>
+</div>
+</article>
+<section id="signup" class="article">
+<h2>More projects by email</h2>
+<p>The seven days above are free to follow at your own pace. Sign up for occasional lessons and challenges.</p>{% set formName="signup" %}{% set button="Subscribe" %}{% include "form.njk" %}</section>

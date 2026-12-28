@@ -1,0 +1,16 @@
+<form class="capture" name="{{ formName }}" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field">
+  <input type="hidden" name="form-name" value="{{ formName }}">
+  <label hidden>Leave blank<input name="bot-field" autocomplete="off" tabindex="-1"></label>
+  <label for="email">{% if formName == 'parent-handbook' %}Parent email address{% else %}Email address{% endif %}</label>
+  <input type="email" id="email" name="email" required autocomplete="email" placeholder="you@example.com" maxlength="254">
+  {% if formName == 'parent-handbook' %}
+  <label class="consent"><input type="checkbox" name="parent-updates" value="yes"><span>Also send me ongoing parent tips and projects. I can unsubscribe anytime.</span></label>
+  {% elif formName == 'contact' %}
+  <label for="message">Message</label><textarea id="message" name="message" required maxlength="2000"></textarea>
+  {% else %}
+  <p class="notice">Under 18? Ask a parent to subscribe for you. Unsubscribe anytime.</p>
+  {% endif %}
+  <button type="submit" class="btn">{{ button }}</button>
+  <p class="notice"><a class="link" href="/privacy/">Privacy and email choices</a></p>
+</form>
+<p class="capture-unavailable" role="status">{% if formName == 'contact' %}Messages{% else %}Email signups{% endif %} are temporarily unavailable. Please check back soon.</p>

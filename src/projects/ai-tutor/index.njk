@@ -1,0 +1,33 @@
+---
+layout: "base.njk"
+view: "tutor"
+title: "How to create a personal AI tutor"
+description: "Build a prompt that uses your interests, checks your understanding and gives hints one question at a time."
+---
+<noscript>
+<p class="wrap">Enable JavaScript for this activity or <a class="link" href="/lessons/">read a lesson</a>.</p>
+</noscript>
+<article class="article">
+<span class="label red">Learn / 15 minutes</span>
+<h1 class="title">Create an AI tutor</h1>
+<p>Choose a topic you’re allowed to study with AI. Name one specific concept. Write what you already think is true before asking for help.</p>
+<div class="panel">
+<form id="create">
+<label>Topic<input id="topic" required maxlength=100 placeholder="Slope of a line">
+</label>
+<label>What do you think you know?<input id="belief" required maxlength=100 placeholder="Slope is rise divided by run.">
+</label>
+<label>An interest to use in examples<input id="example" required maxlength=100 placeholder="Mountain biking">
+</label>
+<button class="btn">Create my tutor prompt</button>
+</form>
+<div id="output" aria-live="polite">
+</div>
+</div>
+<h2>Do the hard part</h2>
+<p>Paste the prompt into an AI chat you can use. Answer three questions, close the chat and explain the concept in your own words. Check against your course material.</p>
+<div class="actions">
+<a class="btn" href="/challenge/">Try the 7-Day Challenge</a>
+<a class="link" href="/projects/">All projects</a>
+</div>
+</article>

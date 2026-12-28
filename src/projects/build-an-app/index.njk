@@ -1,0 +1,31 @@
+---
+layout: "base.njk"
+view: "app"
+title: "Build a goal tracker in 15 minutes"
+description: "Choose a goal, make a simple tracker, test the limits and download your own working app."
+---
+<noscript>
+<p class="wrap">Enable JavaScript for this activity or <a class="link" href="/lessons/">read a lesson</a>.</p>
+</noscript>
+<article class="article">
+<span class="label red">Build / 15 minutes</span>
+<h1 class="title">Build an app</h1>
+<p>Build a one-button goal tracker. Pick a repeatable action, like reading ten chapters. Decide what counts as one rep.</p>
+<div class="panel">
+<form id="create">
+<label>What will you count?<input id="goal" required maxlength=100 placeholder="Chapters read">
+</label>
+<label>Target<input id="target" type="number" min="1" max="10000" required placeholder="10">
+</label>
+<button class="btn">Build my tracker</button>
+</form>
+<div id="output" aria-live="polite">
+</div>
+</div>
+<h2>Do the hard part</h2>
+<p>Try going past the target. Explain how the app prevents it. Ask AI to suggest one test you missed, then run it. Download the tracker to keep a standalone copy.</p>
+<div class="actions">
+<a class="btn" href="/challenge/">Try the 7-Day Challenge</a>
+<a class="link" href="/projects/">All projects</a>
+</div>
+</article>
