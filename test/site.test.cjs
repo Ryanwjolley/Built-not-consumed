@@ -36,3 +36,8 @@ for(const path of ['/parents/','/parents/guide/']){
  assert(!html.match(/<input[^>]+name="parent-updates"[^>]*(checked|required)/));
 }
 console.log(titles.size+' HTML pages, '+sitemap.length+' sitemap entries, all checks passed');
+for (const path of ['/parents/','/parents/guide/','/contact/','/challenge/']){
+ const html=read(path+'index.html')
+ assert(html.includes('data-netlify="true"'))
+ assert(html.includes('class="capture-unavailable"'))
+}

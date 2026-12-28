@@ -241,3 +241,8 @@ if (id === "challenge") {
   $("progress").textContent = done.length + " of 7 days complete";
   $("bar").style.width = (done.length / 7) * 100 + "%";
 }
+
+// Guard against submission if styles are unavailable on an unprocessed build.
+document.querySelectorAll("form.capture[data-netlify]").forEach((form) => {
+  form.addEventListener("submit", (event) => event.preventDefault());
+});

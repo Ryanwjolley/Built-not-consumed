@@ -950,3 +950,8 @@ button:disabled {
     transition: none !important;
   }
 }
+
+/* Netlify removes data-netlify during form processing. Don't collect details
+   when the hosting service hasn't registered a submission endpoint. */
+.capture-unavailable, .capture[data-netlify] { display:none }
+.capture[data-netlify] + .capture-unavailable { display:block; font-weight:600 }
